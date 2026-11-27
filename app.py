@@ -6,7 +6,7 @@ st.set_page_config(page_title="Prova A Python", layout= "wide")
 st.title("Prova A Python")
 st.header("Carros")
 
-path = r"H:\prova_python(32)\PROVA A\numero_veiculos.csv"
+path = "PROVA A\numero_veiculos.csv"
 
 bruto = pd.read_csv(path, sep="," , decimal="." , header=None)
 
